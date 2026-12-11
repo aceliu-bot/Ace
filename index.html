@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AceView 看图 - 下载</title>
+<meta name="description" content="AceView：轻快、强大的 Windows 看图软件，支持常见图片、SVG、PDF、PSD、CAD (DXF/DWG)。">
+<link rel="icon" href="logo_256.png">
+<style>
+  :root { --bg:#fbf8f6; --card:#fff; --text:#2b2f36; --sub:#69707d; --line:#ece6e2; --a1:#ff9d6c; --a2:#f45d8a; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#17181b; --card:#212327; --text:#eef0f3; --sub:#a3a9b4; --line:#33363c; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:48px 20px 32px; }
+  header { text-align:center; }
+  header img { width:104px; height:104px; }
+  h1 { margin:8px 0 0; font-size:44px; background:linear-gradient(90deg,var(--a1),var(--a2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  header p { margin:4px 0 24px; color:var(--sub); font-size:18px; }
+  .btn { display:inline-block; padding:14px 40px; border-radius:999px; background:linear-gradient(90deg,var(--a1),var(--a2)); color:#fff; font-size:19px; font-weight:600; text-decoration:none; }
+  .meta { color:var(--sub); font-size:14px; margin-top:12px; }
+  h2 { font-size:20px; margin:44px 0 14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+  .card b { display:block; margin-bottom:4px; }
+  .card span, .note { color:var(--sub); font-size:14.5px; }
+  ol { margin:0; padding-left:22px; }
+  footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--line); color:var(--sub); font-size:13.5px; text-align:center; }
+  a { color:var(--a2); }
+  #lang { position:absolute; top:16px; right:16px; padding:6px 16px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--text); font:14px "Segoe UI","Microsoft YaHei",sans-serif; cursor:pointer; }
+</style>
+</head>
+<body>
+<button type="button" id="lang">English</button>
+<main>
+  <header>
+    <img src="logo_256.png" alt="AceView logo">
+    <h1>AceView</h1>
+    <p data-en="A light, fast and capable image viewer for Windows">轻快、强大的 Windows 看图软件</p>
+    <a class="btn" id="dl" href="https://github.com/aceliu-bot/Ace/releases/latest" data-en="Free download">免费下载</a>
+    <div class="meta"><span data-en="Windows 10 / 11 (64-bit recommended)">支持 Windows 10 / 11（建议 64 位）</span><span id="ver"></span></div>
+  </header>
+
+  <h2 data-en="Features">主要功能</h2>
+  <div class="grid">
+    <div class="card"><b data-en="Many formats">格式齐全</b><span data-en="JPG, PNG, GIF, TIFF, SVG, PSD and more. WebP / HEIC / RAW need the free Windows image extensions.">JPG、PNG、GIF、TIFF、SVG、PSD 等；WebP / HEIC / RAW 需要系统的免费图像扩展。</span></div>
+    <div class="card"><b data-en="PDF reading">PDF 阅读</b><span data-en="Continuous scrolling, bookmarks, thumbnails and text selection.">连续滚动、目录、页面缩略图、文字选取。</span></div>
+    <div class="card"><b data-en="CAD drawings">CAD 图纸</b><span data-en="Vector display of DXF and DWG. DWG uses an optional component included in the package.">DXF / DWG 矢量显示；DWG 使用安装包自带的可选组件。</span></div>
+    <div class="card"><b data-en="Quick to open">打开快</b><span data-en="Background decoding and preloading of the next picture.">后台解码，预读下一张，翻页顺畅。</span></div>
+    <div class="card"><b data-en="Make it yours">个性外观</b><span data-en="Themes, colours and cursor styles. Chinese and English interface.">主题、颜色、鼠标指针风格可选，中英文界面。</span></div>
+    <div class="card"><b data-en="Online updates">在线升级</b><span data-en="Update to new versions from inside the app.">有新版本时，在软件里一键更新。</span></div>
+  </div>
+
+  <h2 data-en="How to install">安装方法</h2>
+  <div class="card">
+    <ol>
+      <li data-en="Download the zip file.">下载 zip 压缩包。</li>
+      <li data-en="Right-click it and choose &quot;Extract All&quot;. Do not run it from inside the zip.">右键选择“全部解压缩”，不要在压缩包里直接运行。</li>
+      <li data-en="Open the extracted folder and double-click &quot;安装 Install.exe&quot;.">打开解压出的文件夹，双击“安装 Install.exe”。</li>
+    </ol>
+    <p class="note" data-en="If Windows shows &quot;Windows protected your PC&quot;, it is because the app has no code-signing certificate. After checking that you downloaded it from this page, choose &quot;More info&quot; and then &quot;Run anyway&quot;.">如果出现“Windows 已保护你的电脑”，是因为软件没有购买代码签名证书。确认文件是从本页下载的之后，点“更多信息”，再点“仍要运行”。</p>
+  </div>
+
+  <footer>
+    AceView · <span data-en="by Ace">作者 Ace</span> ·
+    <a href="https://github.com/aceliu-bot/Ace/releases" data-en="All versions">历史版本</a>
+  </footer>
+</main>
+<script>
+  // 中英文切换：默认跟随浏览器语言，点右上角按钮后记住选择
+  var items = document.querySelectorAll("[data-en]");
+  items.forEach(function (e) { e.setAttribute("data-zh", e.textContent); });
+  var langBtn = document.getElementById("lang");
+  function setLang(l) {
+    var en = l === "en";
+    document.documentElement.lang = en ? "en" : "zh-CN";
+    document.title = en ? "AceView - Download" : "AceView 看图 - 下载";
+    items.forEach(function (e) { e.textContent = e.getAttribute(en ? "data-en" : "data-zh"); });
+    langBtn.textContent = en ? "中文" : "English";
+  }
+  var lang = /^zh/i.test(navigator.language || "") ? "zh" : "en";
+  try { lang = localStorage.getItem("aceview-lang") || lang; } catch (e) {}
+  setLang(lang);
+  langBtn.onclick = function () {
+    lang = lang === "en" ? "zh" : "en";
+    setLang(lang);
+    try { localStorage.setItem("aceview-lang", lang); } catch (e) {}
+  };
+  // 自动指向最新版安装包；取不到时按钮仍指向 GitHub 的最新版页面
+  fetch("https://api.github.com/repos/aceliu-bot/Ace/releases/latest")
+    .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    .then(function (d) {
+      var a = (d.assets || []).filter(function (x) { return /^AceView_v[\d.]+\.zip$/.test(x.name); })[0];
+      if (!a) return;
+      document.getElementById("dl").href = a.browser_download_url;
+      document.getElementById("ver").textContent = " · " + d.tag_name + " · " + (a.size / 1048576).toFixed(0) + " MB";
+    })
+    .catch(function () {});
+</script>
+</body>
+</html>
