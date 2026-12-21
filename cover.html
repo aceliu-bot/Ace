@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+body{font-family:"Segoe UI","Microsoft YaHei",sans-serif;color:#1d2130;
+ background:radial-gradient(800px 420px at 8% -10%,#e2e6ff 0%,transparent 60%),radial-gradient(700px 420px at 100% 0%,#ffe6ee 0%,transparent 55%),#f5f6fa;
+ display:flex;flex-direction:column;align-items:center;justify-content:center}
+h1{margin:0;font-size:68px;font-weight:800;letter-spacing:-1px}
+p{margin:14px 0 0;font-size:28px;color:#555c6e}
+.row{display:flex;gap:34px;margin-top:52px}
+.app{width:220px;background:#fff;border:1px solid #e8eaf1;border-radius:28px;padding:26px 0 22px;text-align:center;box-shadow:0 14px 34px rgba(20,30,70,.08)}
+.app img{width:104px;height:104px;border-radius:24px}
+.app b{display:block;margin-top:14px;font-size:27px}
+.app span{display:block;margin-top:2px;font-size:19px;color:#8a90a0}
+</style></head><body>
+<h1 id="t"></h1><p id="s"></p>
+<div class="row">
+<div class="app"><img src="assets/acecheck.svg"><b>AceCheck</b><span id="a1"></span></div>
+<div class="app"><img src="assets/aceview.png"><b>AceView</b><span id="a2"></span></div>
+<div class="app"><img src="assets/aceplayer.png"><b>AcePlayer</b><span id="a3"></span></div>
+<div class="app"><img src="assets/acezip.png"><b>AceZIP</b><span id="a4"></span></div>
+</div>
+<script>
+var en=location.hash==='#en', T=en?['The Ace apps','Four free, lightweight desktop apps · tap to download','Spec checker','Image viewer','Video player','Zip & unzip']
+:['Ace 软件合集','四款免费、轻巧的桌面软件 · 点开即可下载','素材规格检查','看图软件','本地视频播放','压缩与解压'];
+['t','s','a1','a2','a3','a4'].forEach(function(id,i){document.getElementById(id).textContent=T[i]});
+</script></body></html>
